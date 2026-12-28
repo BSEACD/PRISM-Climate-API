@@ -4,13 +4,13 @@ This PRISM Climate API is an open source Python tool for downloading, processing
 Precipitation data is available via the current version of the application. More climate variables and functions to analyze those variables will be made available as the application continues to be developed. 
 
 ## Table of Contents
-- [PRISM Climate Group](#prism)
-- [Installation & Dependencies](#install)
-- [Using the API](#usage)
+- [PRISM Climate Group](#prism-climate-group)
+- [Installation & Dependencies](#installation-&-dependencies)
+- [Using the API](#using-the-api)
   - [Configuration](#configuration)
-  - [Application Data](#data)
-  - [Key Features](#features)
-  - [Supported Indices](#indices)
+  - [Application Data](#application-data)
+  - [Key Features](#key-features)
+  - [Supported Indices](#supported-indices)
 - [Documentation](#documentation)
 
 ## PRISM Climate Group
