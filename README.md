@@ -67,8 +67,9 @@ This application features a defined workflow designed to automate the entire dat
   
 ### Supported Indices
 | Variable | Index | Description | Documentation |
-| Precipitation | NAPI | Continuous dimensionless moisture index that normalizes against station mean precipitation and antecedent window length | [Heggen 2001](https://www.researchgate.net/publication/239387432_Normalized_Antecedent_Precipitation_Index) |
-| Precipitation | NRCS-CN | Estimates direct rainfall runoff depth from total rainfall using a dimensionless basin parameter driven by soil group, land cover, and antecedent moisture | [National Engineering Handbook 2021](https://directives.nrcs.usda.gov/sites/default/files2/1712930818/31754.pdf) |
+| :--- | :--- | :--- | :--- |
+| Precipitation | `NAPI` | Computes a continuous, dimensionless moisture index normalized against station mean precipitation and antecedent window length | [Heggen 2001](https://doi.org/10.1061/(ASCE)1084-0699(2001)6:5(377)) |
+| Precipitation | `NRCS-CN` | Estimates direct rainfall runoff depth from total rainfall using a dimensionless basin parameter driven by soil group, land cover, and antecedent moisture | [National Engineering Handbook 2021](https://directives.sc.egov.usda.gov/directive/24): Chapter 2, Part 650 |
 
 ## Documentation
 Official, technical, documentation is coming soon
